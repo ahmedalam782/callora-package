@@ -1,0 +1,38 @@
+import 'call_labels.dart';
+
+/// The words of the call screens in Arabic.
+const CallLabels arabicCallLabels = CallLabels(
+  privateCall: 'مكالمة خاصة',
+  voiceCall: 'مكالمة صوتية',
+  videoCall: 'مكالمة فيديو',
+  incomingCall: 'مكالمة واردة',
+  calling: 'جارٍ الاتصال',
+  accept: 'رد',
+  decline: 'رفض',
+  cancel: 'إلغاء الاتصال',
+  end: 'إنهاء المكالمة',
+  mute: 'كتم الصوت',
+  unmute: 'إلغاء الكتم',
+  speaker: 'مكبر الصوت',
+  keypad: 'لوحة الأرقام',
+  hideKeypad: 'إخفاء',
+  camera: 'الكاميرا',
+  flipCamera: 'قلب',
+  callEnded: 'انتهت المكالمة',
+  callAgain: 'اتصال مجددًا',
+  close: 'إغلاق',
+  connecting: 'جارٍ الاتصال…',
+  connectingVideo: 'جارٍ تشغيل الفيديو',
+  reconnecting: 'جارٍ إعادة الاتصال…',
+  cameraOff: 'الكاميرا مقفولة',
+  openSettings: 'فتح الإعدادات',
+  connectionError: 'خطأ في الاتصال',
+  retry: 'إعادة المحاولة',
+  missedCall: 'مكالمة فائتة',
+  unknownCaller: 'متصل غير معروف',
+  lockScreenTitle: 'ردّ على المكالمات من شاشة القفل',
+  lockScreenBody:
+      'اسمح بالعرض فوق التطبيقات الأخرى لتظهر المكالمة الواردة بملء الشاشة مثل المكالمات العادية. يمكنك إيقاف ذلك في أي وقت.',
+  allow: 'سماح',
+  notNow: 'ليس الآن',
+);

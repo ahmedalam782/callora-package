@@ -1,0 +1,77 @@
+group = "com.alam.callora"
+version = "1.0-SNAPSHOT"
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+apply plugin: "com.android.library"
+
+android {
+    // flutter_webrtc and the other Android dependencies require API 36+.
+    compileSdk 37
+    if (project.android.hasProperty("namespace")) {
+        namespace = "com.alam.callora"
+    }
+
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlin {
+        compilerOptions {
+            jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_1_8
+        }
+    }
+
+    sourceSets {
+        main.java.srcDirs += "src/main/kotlin"
+        test.java.srcDirs += "src/test/kotlin"
+    }
+
+    defaultConfig {
+        minSdk = 21
+        // R8 rules an app needs for this package: they travel with it.
+        consumerProguardFiles 'consumer-rules.pro'
+    }
+
+    dependencies {
+        testImplementation("org.jetbrains.kotlin:kotlin-test")
+        testImplementation("org.mockito:mockito-core:5.0.0")
+    }
+//    packagingOptions {
+//        exclude 'META-INF/NOTICE.md'
+//        exclude 'META-INF/LICENSE.md'
+//        // يمكنك إضافة المزيد من الملفات إذا ظهرت مشاكل مماثلة
+//    }
+
+    testOptions {
+        unitTests.all {
+            useJUnitPlatform()
+
+            testLogging {
+               events "passed", "skipped", "failed", "standardOut", "standardError"
+               outputs.upToDateWhen {false}
+               showStandardStreams = true
+            }
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'de.hdodenhof:circleimageview:3.1.0'
+    implementation 'com.squareup.picasso:picasso:2.71828'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
+    implementation 'com.fasterxml.jackson.core:jackson-core:2.10.1'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.10.1'
+//    implementation 'com.fasterxml.jackson.core:jackson-annotations:2.10.1'
+//    implementation 'com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.10.1'
+//    implementation 'com.fasterxml.jackson.module:jackson-module-kotlin:2.10.1'
+}

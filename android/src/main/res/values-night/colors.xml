@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="call_bg">#10151C</color>
+    <color name="call_card">#222B37</color>
+    <color name="call_text">#F3F5F8</color>
+    <color name="call_muted">#A8B3C2</color>
+</resources>

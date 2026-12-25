@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The default logo: a square in the accent colour with a white handset, like
+     the Flutter screens. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="30"
+    android:viewportHeight="30">
+    <path
+        android:fillColor="@color/callora_accent"
+        android:pathData="M9,0H21A9,9 0 0 1 30,9V21A9,9 0 0 1 21,30H9A9,9 0 0 1 0,21V9A9,9 0 0 1 9,0Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9.1,8.2C9.7,7.8 10.4,7.9 10.8,8.5L12.5,11C12.9,11.6 12.8,12.2 12.3,12.7L11.2,13.7C12.3,15.9 14.1,17.7 16.3,18.8L17.3,17.7C17.8,17.2 18.4,17.1 19,17.5L21.5,19.2C22.1,19.6 22.2,20.3 21.8,20.9L20.9,22.2C20.3,23 19.3,23.3 18.3,23C12.8,21.5 8.5,17.2 7,11.7C6.7,10.7 7,9.7 7.8,9.1L9.1,8.2Z" />
+</vector>

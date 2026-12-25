@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Light by default; values-night/colors.xml has the dark ones. -->
+    <color name="call_bg">#F7F8FA</color>
+    <color name="call_card">#E7EAF0</color>
+    <color name="call_text">#121821</color>
+    <color name="call_muted">#4C5768</color>
+    <!-- The app's accent when it saved none. -->
+    <color name="callora_accent">#2F5BEA</color>
+
+    <color name="accept">#137A4B</color>
+    <color name="accept_ripple">#7FD99A</color>
+    <color name="decline">#C62F35</color>
+    <color name="decline_ripple">#F08A8E</color>
+
+    <color name="action_text">#FFFFFF</color>
+    <color name="ripple_main_color">#80ffffff</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#808080</color>
+</resources>

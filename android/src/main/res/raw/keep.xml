@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The call sounds are found by name at run time, so the resource shrinker of a
+     release build cannot see that they are used. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/callora_ringtone,@raw/callora_missed" />

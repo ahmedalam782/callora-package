@@ -1,0 +1,80 @@
+Callora Client Licence
+
+Copyright (c) 2026 Ahmed Alam (Tayyar Labs). All rights reserved.
+
+This package ("Callora") is the client of the Callora calling service. The
+source is visible so that you can read it, audit it and build with it. It is
+not open source, and the rights below are the only rights you have.
+
+1. What you may do
+
+   You may download this package and use it, unmodified, inside an app of
+   yours to connect that app to the Callora service run by the copyright
+   holder (or to a server the copyright holder has given you written
+   permission to use), under the terms and prices of that service.
+
+   You may make private changes needed to build and run your own app with
+   it (for example to fix a build problem), but those changes stay with you
+   and may not be shared.
+
+2. What you may not do
+
+   Without written permission from the copyright holder you may not:
+
+   a. use this package, or any part of it, with a server or service other
+      than the Callora service;
+   b. build, run or help build a calling, signalling or push service, or any
+      product that competes with Callora, using this package, its code, or
+      anything copied or derived from it;
+   c. copy, publish, redistribute, sublicense, sell or host this package or
+      any part of it, changed or not, including by uploading a fork to a
+      package registry or a code host;
+   d. translate, port or rewrite its code in another language or framework;
+   e. remove or change this licence or any copyright notice;
+   f. use the names Callora or Tayyar Labs for a product of your own.
+
+3. Ending
+
+   If you break this licence, your rights under it end at once. Stop using
+   the package and delete your copies.
+
+4. No warranty
+
+   Callora is provided "AS IS", without warranty of any kind. The copyright
+   holder is not liable for any claim, damages or other liability arising
+   from its use.
+
+5. Contact
+
+   For permission or any other licence, write to the copyright holder.
+
+
+Third-party software
+--------------------
+
+Parts of the Android code in this package (the incoming-call screen, its
+notifications and the plugin channel) are derived from the open-source plugin
+"flutter_callkit_incoming", which is distributed under the MIT License. As that
+licence requires, its notice is kept here. It applies to that part only.
+
+MIT License
+
+Copyright (c) 2021 Hien Nguyen
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
