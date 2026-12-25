@@ -709,4 +709,4 @@ One small file per job, so each can be read and changed alone.
 
 ## Support
 
-Contact Ahmed Alam.
+Contact Ahmed Alam, hello@calloralabs.com.de. Account and keys: https://console.calloralabs.com.de
