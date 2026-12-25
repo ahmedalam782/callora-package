@@ -5,6 +5,8 @@ with an incoming-call screen that works with the app open, in the background,
 locked or closed. This is the **only** documentation file of the package: copy
 the `callora` folder into another app and follow it from top to bottom.
 
+**Using an AI coding agent?** Give it `skills/callora-integration/SKILL.md` from this repository. It adds Callora to your Flutter app for you, step by step.
+
 Package version 3.0.0 · Flutter >= 3.3, Dart ^3.4.3 · Android `minSdk 26` · iOS 15+
 
 Two users who call each other must use the **same call server** and share one
